@@ -24,7 +24,7 @@ Never use Inter, Roboto, Open Sans, Arial or system-ui.
 
 All colors are CSS variables on `:root`. Background `--bg` #0e0e0e, text `--fg` #f2f2f2, labels `--lb`, borders `--bd` and `--b2`.
 
-The accent `--ac` #e8ff5a appears in three places only: the availability dot, the "See the work" button and the card arrows. Never in charts.
+The accent `--ac` #e8ff5a appears in two places only: the "See my projects" button and the card arrows. Never in charts.
 
 ## Charts
 
