@@ -22,9 +22,9 @@ Never use Inter, Roboto, Open Sans, Arial or system-ui.
 
 ## Color
 
-All colors are CSS variables on `:root`. Background `--bg` #0e0e0e, text `--fg` #f2f2f2, labels `--lb`, borders `--bd` and `--b2`.
+All colors are CSS variables on `:root`. Background `--bg` #17181b (charcoal), cards `--cd` #222428, text `--fg` #f1f0ec, labels `--lb` #cbcac5, borders `--bd` and `--b2`.
 
-The accent `--ac` #e8ff5a appears in two places only: the "See my projects" button and the card arrows. Never in charts.
+The accent `--ac` #e8ff5a marks links, key results and interactive controls. Never in charts.
 
 ## Charts
 
@@ -40,14 +40,17 @@ Solid means yes or first, outline means no or second, gray means background. Sha
 | Outcome number | `.num` |
 | Bar pair | `.bars` |
 | Scouting tool | `#tool` |
+| Fourth-down tool | `#fourthtool` |
+| Sticky menu | `.nv` |
+| Data write-up | `data.html` and its PDF |
 
 ## Case studies
 
-Every project states a problem, an approach and an outcome. Use real numbers only. If a result hasn't been measured, say so.
+Every project opens with its tools, a one-line result and its data size and dates. Then: Problem, Approach, Outcome, Limits, What I would improve next. Date anything that will change, such as "through Week 16". Use real numbers only. If a result hasn't been measured, say so.
 
 ## Forbidden
 
-- Filled cards, rounded corners, shadows and gradients
+- Rounded corners, shadows and gradients
 - Three equal cards in a row, or centered heroes
 - Icon libraries and stock photos
 - Blinking or pulsing indicators
@@ -55,3 +58,11 @@ Every project states a problem, an approach and an outcome. Use real numbers onl
 ## Motion
 
 Dots move from one chart into the next. Everything must still work with reduced motion turned on.
+
+## Consulting version
+
+Add `?for=consulting` to the address to show the stadium project first.
+
+## Confidential work
+
+The stadium project is under an NDA. Never add client data, wait times, sales figures, client names or the final recommendations.
