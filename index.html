@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Adir Doddapaneni</title>
+<meta name="claude:search" content="Student portfolio website of Adir Doddapaneni, a Georgia Tech business student who works on sports data. Scroll and one set of dots rearranges from his name into a chart for each project, then open case studies on player scouting, NFL prediction and stadium consulting. Dark pitch green with white and coral.">
+<meta name="description" content="Adir Doddapaneni, business student at Georgia Tech. Projects in sports analytics and consulting: a player scouting system, an NFL prediction model, and Mercedes-Benz Stadium fan experience.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--g:#08382a;--deep:#052519;--mid:#2f7a5f;--ink:#fff;--soft:#c5ddd2;--hot:#ff7a50;--lem:#ffe45c;--line:#ffffff2e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--g);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",Arial,sans-serif}
+.w{max-width:1200px;margin:auto;padding-inline:max(20px,5vw)}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0 0 1em;max-width:66ch}a{color:inherit}
+button,input{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--lem);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:26px;background:var(--hot);color:#2b0d02;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--lem)}
+.btn.b{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
+[hidden]{display:none!important}
+::view-transition-old(root){animation:out .28s ease both}::view-transition-new(root){animation:in .45s .08s ease both}
+@keyframes out{to{opacity:0;transform:translateY(-24px)}}@keyframes in{from{opacity:0;transform:translateY(40px)}}
+::view-transition-group(ttl){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,1.2,.4,1)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--g);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+nav a{text-decoration:none;font-weight:700;padding:10px 0}nav span{display:flex;gap:22px}nav a:hover{color:var(--lem)}
+#bar{position:absolute;left:0;bottom:-2px;height:3px;width:100%;background:var(--hot);transform-origin:0 0;transform:scaleX(0)}
+.story{position:relative}
+.stage{position:sticky;top:57px;height:46vh;height:46svh;z-index:2;background:var(--g)}
+#dots{display:block;width:100%;height:calc(100% - 44px);touch-action:pan-y}
+#cap{position:absolute;left:0;right:0;bottom:0;height:42px;margin:0;font-size:14px;line-height:1.35;color:var(--soft);max-width:none}
+.step{min-height:78vh;min-height:78svh;padding:34px 0 60px}
+.step h1{font-size:clamp(42px,8vw,76px)}.step h2{font-size:clamp(32px,5vw,50px);margin-bottom:16px}
+.step .lead{font-size:clamp(19px,2.4vw,23px);line-height:1.45;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.big{display:block;font-size:clamp(56px,10vw,104px);line-height:1;font-weight:800;color:var(--lem);letter-spacing:-.04em}
+@media(min-width:900px){.story>.w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}.stage{order:2;height:calc(100vh - 57px)}.step{min-height:calc(100vh - 57px);display:flex;flex-direction:column;justify-content:center;padding:40px 0}#dots{height:calc(100% - 60px)}#cap{bottom:8px}.step h1{font-size:clamp(42px,4.9vw,62px)}#steps{padding-right:8px}}
+</style>
+<nav><div class="w"><a href="#home">Adir Doddapaneni</a><span><a href="#about">About</a><a href="#contact">Contact</a></span></div><div id="bar"></div></nav>
+
+<main id="v-home">
+<section class="story"><div class="w">
+<div class="stage"><canvas id="dots" role="img" aria-label="Dots spelling Adir"></canvas><p id="cap" aria-live="polite"></p></div>
+<div id="steps">
+<div class="step" data-l="name"><h1>Adir Doddapaneni</h1>
+<p class="lead">I use data to answer sports questions, then test whether the answer holds up.</p>
+<p>Business student at Georgia Tech. Eagle Scout. Atlanta sports and Manchester United fan, so I'm used to working with very small samples of joy.</p>
+<div class="acts"><a class="btn" href="#work">See my work</a><a class="btn b" href="https://linkedin.com/in/adir-doddapaneni-365929269">LinkedIn</a></div></div>
+<div class="step" data-l="map" id="s1"><h2>Who plays like N'Golo Kanté?</h2>
+<p>I turned 1,517 soccer matches into style profiles for 1,267 players. Kanté's closest match was Idrissa Gueye, who had just been relegated. Everton signed him that same summer.</p>
+<div class="acts"><a class="btn" href="#scouting">Open the scouting system</a></div></div>
+<div class="step" data-l="season" id="s2"><h2>Can a model call NFL games?</h2>
+<p><span class="big">68%</span></p><p>My model has picked 163 of 238 winners in 2026, on games it had never seen. Picking the home team every time gets 52%.</p>
+<div class="acts"><a class="btn" href="#nfl">See how it works</a></div></div>
+<div class="step" data-l="calib" id="s3"><h2>Does it know when it's unsure?</h2>
+<p>Mostly, yes. When the model says about 75%, that team wins 72% of the time. When it's close to a coin flip, so are the results.</p>
+<div class="acts"><a class="btn b" href="#nfl">Read the case study</a></div></div>
+<div class="step" data-l="bowl" id="s4"><h2>What slows down a concert floor?</h2>
+<p>As a student consultant, I studied the concert floor at Mercedes-Benz Stadium, which holds 75,000+ people, and presented ideas to AMB Sports &amp; Entertainment.</p>
+<div class="acts"><a class="btn" href="#stadium">Open the project</a></div></div>
+</div></div></section>
+
+<style>
+.about{background:#fff;color:#06291e;padding-block:clamp(48px,7vw,96px)}
+.about h2{font-size:clamp(34px,5vw,54px);margin-bottom:28px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 40px;padding:22px 0;border-top:2px solid #06291e}
+.job h3{font-size:22px}.job small{font-size:15px;color:#3d6153}.job p{margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 48px;margin-top:48px}.two h3{font-size:24px;margin-bottom:10px}
+@media(max-width:700px){.job{grid-template-columns:1fr}}
+.end{background:var(--hot);color:#2b0d02;padding-block:clamp(48px,7vw,90px)}.end h2{font-size:clamp(36px,6vw,64px);margin-bottom:14px}
+.end .btn{background:#2b0d02;color:#fff}.end .mail{font-size:clamp(18px,4.6vw,30px);font-weight:700;overflow-wrap:anywhere}
+</style>
+<section class="about" id="s-about"><div class="w"><h2>Where I've worked</h2>
+<div class="job"><div><h3>Oxford Chase Advisors</h3><small>Research Analyst, June 2026 to now</small></div><p>I track interest rates, Treasuries, manufacturing and freight data to support investment analysis. I also compared economic output with stock market value across 13 countries.</p></div>
+<div class="job"><div><h3>National Sports Agency</h3><small>Marketing and Athlete Support, fall 2026</small></div><p>I reported live stats for NFL and college games, tracked athlete endorsement activity, and researched 47+ brands for athlete gift bags, checking each against compliance rules.</p></div>
+<div class="job"><div><h3>MilkShake Factory</h3><small>Assistant General Manager, Marketing, September 2025 to now</small></div><p>I help run daily operations and staff, and plan promotions, community partnerships and events that bring people in.</p></div>
+<div class="two"><div><h3>Education</h3><p>Georgia Tech, Scheller College of Business. B.S. in Business Administration, expected May 2029. GPA 3.7.</p><p>Focus: information technology management, with interests in computing and AI, and the business of sports.</p></div>
+<div><h3>Tools</h3><p>Python (pandas, scikit-learn), Streamlit, Excel dashboards, PowerPoint, Canva.</p></div>
+<div><h3>Outside work</h3><p>Eagle Scout. I played soccer through high school and coached youth basketball.</p></div></div></div></section>
+</main>
+
+<style>
+.case{animation:none}.case header{padding-block:28px 40px}.case header h1{font-size:clamp(38px,6.6vw,72px);max-width:16ch}
+.back{display:inline-block;padding:10px 0;margin-bottom:18px;font-weight:700}
+.case header p{font-size:clamp(19px,2.4vw,23px);line-height:1.45;margin:18px 0 0;color:var(--soft)}
+.sheet{background:#fff;color:#06291e;padding-block:clamp(36px,5vw,64px)}
+.sheet h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 14px}.sheet section+section{margin-top:clamp(44px,6vw,72px)}
+.sheet .btn{color:#2b0d02}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:26px 40px}.facts b{display:block;font-size:clamp(44px,6vw,64px);line-height:1;letter-spacing:-.03em;color:#0b6b4c;margin-bottom:8px}.facts p{margin:0}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:26px 40px}.list h3{font-size:21px;margin-bottom:6px}.list p{margin:0}
+.row{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;margin-bottom:14px;line-height:1.2}
+.hb{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}.hb i{height:20px;background:#0b6b4c;transform-origin:0 0;animation:grow .9s cubic-bezier(.2,.8,.2,1) backwards}.hb i.o{background:var(--hot)}
+@keyframes grow{from{transform:scaleX(0)}}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:700;margin-bottom:16px}.key i{display:inline-block;width:14px;height:14px;margin-right:8px}
+.next{padding-block:40px}.next a{font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1}
+@media(max-width:500px){.row{grid-template-columns:104px 1fr;font-size:15px}}
+</style>
+
+<article class="case" id="v-scouting" hidden>
+<header class="w"><a class="back" href="#home">Back to all work</a><h1>Who plays like N'Golo Kanté?</h1><p>A scouting system that finds players with similar styles, using only match data from four European leagues.</p></header>
+<style>
+.tool{background:var(--deep);padding-block:32px 40px}.tool h2{font-size:clamp(26px,3.6vw,38px)}
+.find{position:relative;max-width:460px;margin:16px 0 10px}#q{width:100%;height:50px;border:0;border-radius:8px;padding:0 14px;background:#fff;color:#06291e;font-weight:600}
+#hits{position:absolute;z-index:3;top:54px;left:0;right:0;background:#fff;color:#06291e;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px #0008}
+#hits button{display:block;width:100%;min-height:46px;padding:8px 14px;border:0;border-bottom:1px solid #d6e4dd;background:none;color:inherit;text-align:left;cursor:pointer}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}.pre button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #ffffff66;background:none;color:#fff;cursor:pointer}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:32px 52px}.cols h3{font-size:22px;margin-bottom:4px}.cols p{color:var(--soft);font-size:15px}
+#list button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:none;color:#fff;text-align:left;cursor:pointer;transition:background .2s,padding .2s}
+#list button:hover{padding-left:18px}#list button[aria-pressed=true]{background:#ffffff1f}#list b{display:block}#list small{font-size:14px;color:var(--soft)}#list strong{font-size:21px;color:var(--lem)}
+.r{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;margin-bottom:11px;font-size:15px;line-height:1.2}.b2{display:flex;align-items:center;gap:6px;font-size:13px}.b2 i{height:11px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+</style>
+<div class="tool"><div class="w"><h2>Try it</h2>
+<div class="find"><label for="q" style="position:absolute;clip-path:inset(50%)">Search for a player from 2015/16</label><input id="q" autocomplete="off" placeholder="Search a player from 2015/16"><div id="hits"></div></div><div class="pre" id="pre"></div>
+<div class="cols"><div><h3 id="me">Loading players</h3><p id="info"></p><div id="list"></div></div><div><h3>Side by side</h3><p>Percentile among players in the same position. Tap a name in the list to compare.</p><div class="key" id="key"></div><div id="bars"></div></div></div></div></div>
+<div class="sheet"><div class="w">
+<section><h2>The question</h2><p>Kanté left Leicester in 2016. I wanted to know if match data alone could point to the players most like him.</p><p>Out of 298 midfielders, the model's top answer was Idrissa Gueye. He had just been relegated with Aston Villa, and Everton signed him that summer for a reported £7.1m. The model never saw any transfer data.</p></section>
+<section><h2>How it works</h2><div class="list"><div><h3>Count</h3><p>Passes, carries, shots and defensive actions from 1,517 matches, per 90 minutes played.</p></div><div><h3>Make it fair</h3><p>Teams without the ball defend more, so defensive stats are adjusted for possession.</p></div><div><h3>Compare</h3><p>23 stats in seven equal groups, measured only against players in the same position.</p></div><div><h3>Match</h3><p>The closer two profiles are, the more alike the players. 99% means closer than 99% of all pairs.</p></div></div></section>
+<section><h2>I tried to break it</h2><div class="facts"><div><b>12/12</b><p>I rebuilt the model 12 ways. Gueye stayed in the top three every time.</p></div><div><b>49%</b><p>I resampled the season 200 times. Gueye came first in about half, more than twice as often as anyone else.</p></div><div><b>58%</b><p>I split seasons in half. One half found the same player in the other 58% of the time. Guessing gets under 1%.</p></div></div></section>
+<section><h2>What it can't do</h2><p>It finds style, not quality. It struggles with centre-backs, because positioning barely shows up in this data. It knows nothing about age, wages or injuries. And my possession adjustment didn't improve the test score, 58% against 60% without it. I kept it because both halves of that test come from the same team, so the test can't judge it fairly.</p><p><small>Built with Python, pandas and scikit-learn. Data: StatsBomb. Transfer fee from press reports.</small></p></section>
+</div></div><div class="next w">Next project<br><a href="#nfl">Can a model call NFL games?</a></div></article>
+
+<article class="case" id="v-nfl" hidden>
+<header class="w"><a class="back" href="#home">Back to all work</a><h1>Can a model call NFL games?</h1><p>A prediction model trained on every season from 2012 to 2025, then tested live on 2026.</p></header>
+<div class="sheet"><div class="w">
+<section><div class="facts"><div><b>163</b><p>winners picked out of 238 games, through Week 16 of 2026. Two more games ended in ties.</p></div><div><b>68%</b><p>accuracy, against 52% for picking the home team every time.</p></div><div><b>0</b><p>2026 games used in training. Every pick was on a game the model had never seen.</p></div></div></section>
+<section><h2>When it says 75%, it should win about 75%</h2><p>A good model knows when it's unsure. I grouped every 2026 pick by the model's confidence and checked how often it was right.</p><div class="key"><span><i style="background:#0b6b4c"></i>What the model said</span><span><i style="background:var(--hot)"></i>What happened</span></div><div id="cal"></div></section>
+<section><h2>More data made it worse</h2><p>I started with 29 inputs, then added every stat I could find. With 65, the error went up. NFL seasons are short, so the extra columns mostly added noise. Keeping the 29 and using a simpler model gave the best result.</p><div id="err"></div><p><small>Average error score (log loss) across the 2023 to 2026 test seasons. Lower is better. Bars start at 0.60 so the gap is visible.</small></p></section>
+<section><h2>How it works</h2><div class="list"><div><h3>Collect</h3><p>Scores and every play since 2012, from the public nflverse data.</p></div><div><h3>Prepare</h3><p>Team efficiency, rest, weather and pre-game market expectations. Recent games count more, and nothing from the game itself leaks in.</p></div><div><h3>Test in order</h3><p>Train on past seasons, test on the next one. A random split would let the model learn from the future.</p></div><div><h3>Repeat weekly</h3><p>The whole pipeline reruns on its own during the season.</p></div></div></section>
+<section><h2>How clean is the 2026 test?</h2><p>The model never trained on a 2026 game. But I picked the final setup in early November, partly by checking results that included the first weeks of this season. Since then, from Week 10 to Week 16, it has picked 70 of 102 (69%), so the accuracy has held up.</p></section>
+<section><h2>What's next</h2><p>I tested weekly injury reports, but they didn't help the win predictions, so I left them out. I've also built an NBA version, which has picked 328 of 491 games (67%) so far this season.</p><p><small>Built with Python, pandas and scikit-learn. NFL results through December 28, 2026. NBA through December 30.</small></p></section>
+</div></div><div class="next w">Next project<br><a href="#stadium">What slows down a concert floor?</a></div></article>
+
+<article class="case" id="v-stadium" hidden>
+<header class="w"><a class="back" href="#home">Back to all work</a><h1>What slows down a concert floor?</h1><p>A consulting project for Mercedes-Benz Stadium with Georgia Tech's Sports Business Club, fall 2026.</p></header>
+<div class="sheet"><div class="w">
+<section><h2>The problem</h2><p>A football stadium isn't built for thousands of fans standing on the field. Our team looked at the concert-floor experience at a venue that holds 75,000+ people and found three things to fix.</p><div class="facts"><div><b>Drinks</b><p>Getting one without missing the show.</p></div><div><b>Queues</b><p>Time spent waiting in line.</p></div><div><b>Space</b><p>How the floor and concourse get used.</p></div></div></section>
+<section><h2>What we did</h2><p>We compared how five NFL venues handle the same problems, including SoFi Stadium, MetLife Stadium and U.S. Bank Stadium, and looked for ideas that would work in Atlanta.</p></section>
+<section><h2>What we recommended</h2><div class="list"><div><h3>Mobile order-ahead</h3><p>Order from the floor, then pick up without the wait.</p></div><div><h3>Beverage-only lanes</h3><p>A quick drink shouldn't sit behind a food order.</p></div><div><h3>Wait-time maps</h3><p>Show fans which concourse lines are short.</p></div><div><h3>QR-code signs</h3><p>Point people to the nearest option from where they stand.</p></div></div></section>
+<section><h2>The result</h2><p>We presented our findings to AMB Sports &amp; Entertainment leadership.</p></section>
+</div></div><div class="next w">Next project<br><a href="#scouting">Who plays like N'Golo Kanté?</a></div></article>
+
+<section class="end" id="s-contact"><div class="w"><h2>Let's talk</h2><p>I'm looking for Summer 2027 internships in sports business, analytics and consulting.</p><p class="mail">adoddapaneni30@gatech.edu</p><div class="acts"><button class="btn" id="copy">Copy email</button><a class="btn" href="https://linkedin.com/in/adir-doddapaneni-365929269">LinkedIn</a></div></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+let D=[],by={};
+
+/* The dots: one set of points, five layouts. Each layout returns a target for every dot. */
+const cv=$('dots'),cx=cv.getContext('2d'),N=640,MID='#2f7a5f',WHITE='#ffffff',HOT='#ff7a50',LEM='#ffe45c';
+const SEASON=['13 0 3','11 0 5','8 0 8','11 0 5','8 1 6','7 0 7','10 0 4','11 0 3','14 0 1','9 0 5','10 0 3','12 0 4','8 0 6','10 0 5','8 1 7','13 0 3'].map(s=>s.split(' ').map(Number));
+const CAL=[[75,43,'55%'],[76,54,'64%'],[68,49,'75%'],[19,17,'85%']];
+const P=Array.from({length:N},(_,i)=>({x:0,y:0,r:0,c:MID,k:(i*7919%N)/N}));
+let W=0,H=0,cur='',t0=0,labels=[],ptr=null,raf=0,hot=-1;
+const far=(i)=>({x:(i*97%N)/N*W,y:(i*53%N)/N*H,r:1.1,c:MID});
+const L={
+name(){const o=document.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d',{willReadFrequently:true});let f=H*.8;g.font=`800 ${f}px "Schibsted Grotesk",Arial`;f=Math.min(f,f*(W*.9)/g.measureText('ADIR').width);g.font=`800 ${f}px "Schibsted Grotesk",Arial`;g.textAlign='center';g.textBaseline='middle';g.fillText('ADIR',W/2,H/2);
+ const d=g.getImageData(0,0,W,H).data;let s=4,pts;do{pts=[];for(let y=s/2|0;y<H;y+=s)for(let x=s/2|0;x<W;x+=s)if(d[((y|0)*W+(x|0))*4+3]>128)pts.push([x,y]);s+=.5}while(pts.length>N);
+ return{cap:'These 640 dots are about to become my projects. Scroll.',to:P.map((_,i)=>pts[i]?{x:pts[i][0],y:pts[i][1],r:s*.4,c:i%9?WHITE:HOT}:far(i))}},
+map(){const m=D.filter(d=>d.g==='Central midfielder');if(!m.length)return{cap:'Loading players',to:P.map((_,i)=>far(i))};
+ const q=(a,p)=>a.sort((x,y)=>x-y)[a.length*p|0],x0=q(m.map(d=>d.x),.005),x1=q(m.map(d=>d.x),.99),y0=q(m.map(d=>d.y),.005),y1=q(m.map(d=>d.y),.99),cl=(v)=>Math.max(0,Math.min(1,v)),lb=[];
+ const to=P.map((_,i)=>{const d=m[i];if(!d)return far(i);const k=d.n==="N'Golo Kanté",g=d.n==='Idrissa Gueye',p={x:16+cl((d.x-x0)/(x1-x0))*(W-32),y:24+cl((d.y-y0)/(y1-y0))*(H-48),r:k||g?9:4,c:k?LEM:g?HOT:'#8fc4ae',n:d.n+', '+d.t};if(k||g)lb.push({x:p.x+13,y:p.y+(k?16:-8),s:k?'Kanté':'Gueye',b:1});return p});
+ return{lb,cap:'299 midfielders. Dots close together play alike. Point at or tap one to see who it is.',to}},
+season(){const w=(W-16)/16,h=(H-36)/16,r=Math.min(w,h)*.38,to=[],lb=[];SEASON.forEach(([a,t,b],c)=>{for(let j=0;j<a+t+b;j++)to.push({x:8+w*(c+.5),y:H-28-h*(j+.5),r,c:j<a?WHITE:j<a+t?LEM:HOT});if(c%5===0)lb.push({x:8+w*(c+.5),y:H-8,s:'Week '+(c+1),m:c===0?'left':c===15?'right':'center'})});
+ return{lb,cap:'Every 2026 game by week. White: right. Coral: wrong. Yellow: tie.',to:P.map((_,i)=>to[i]||far(i))}},
+calib(){const w=(W-16)/4,fit=n=>Math.min(w*.84/n,(H-56)/Math.ceil(76/n)),n=[3,4,5,6,7,8].reduce((a,b)=>fit(b)>fit(a)?b:a),s=fit(n),to=[],lb=[];CAL.forEach(([a,ok,t],c)=>{const x=8+w*(c+.5)-n*s/2;for(let j=0;j<a;j++)to.push({x:x+s*(j%n+.5),y:H-46-s*((j/n|0)+.5),r:s*.38,c:j<ok?WHITE:HOT});lb.push({x:8+w*(c+.5),y:H-26,s:'Said '+t,m:'center'},{x:8+w*(c+.5),y:H-7,s:'Won '+Math.round(ok/a*100)+'%',m:'center',b:1})});
+ return{lb,cap:'2026 picks grouped by how confident the model was.',to:P.map((_,i)=>to[i]||far(i))}},
+bowl(){const X=W/2,Y=H/2,A=W*.47,B=Math.min(H*.42,W*.36),to=[];for(let k=0;k<6;k++){const f=1-k*.085,c=88-k*5;for(let j=0;j<c;j++){const a=j/c*6.2832;to.push({x:X+A*f*Math.cos(a),y:Y+B*f*Math.sin(a),r:3,c:k%2?'#5fa88b':'#8fc4ae'})}}
+ for(let i=0;to.length<N;i++){const c=16,r=i/c|0;to.push({x:X-A*.36+A*.72*((i%c)+.5+(r%2)*.4)/c,y:Y-B*.36+B*.062*r,r:3.4,c:HOT})}
+ return{cap:'Illustration: the crowd on the floor, and the stands around it.',to}}
+};
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function go(l,force){if(l===cur&&!force)return;cur=l;W=cv.clientWidth;H=cv.clientHeight;if(!W)return;const d=Math.min(2,devicePixelRatio||1);if(cv.width!==W*d|0||cv.height!==H*d|0){cv.width=W*d;cv.height=H*d}cx.setTransform(d,0,0,d,0,0);
+ const o=L[l]();labels=o.lb||[];hot=-1;$('cap').textContent=o.cap;cv.setAttribute('aria-label',o.cap);
+ P.forEach((p,i)=>{p.fx=p.x;p.fy=p.y;p.fr=p.r;p.to=o.to[i];p.c0=p.c;p.sw=(p.k-.5)*140});t0=performance.now();if(!raf)raf=requestAnimationFrame(tick)}
+function tick(now){raf=0;const e=calm.matches?9999:now-t0;let live=false;cx.clearRect(0,0,W,H);
+ for(const far of[1,0])for(const p of P){if((p.to.r<2?1:0)!==far)continue;const u=Math.max(0,Math.min(1,(e-p.k*450)/900)),v=ease(u),a=Math.sin(u*Math.PI)*p.sw;if(u<1)live=true;p.x=p.fx+(p.to.x-p.fx)*v+a*.6;p.y=p.fy+(p.to.y-p.fy)*v+a;p.r=p.fr+(p.to.r-p.fr)*v;p.c=u>.5?p.to.c:p.c0;
+  let x=p.x,y=p.y;if(ptr&&!calm.matches&&cur!=='map'){const dx=x-ptr.x,dy=y-ptr.y,q=Math.hypot(dx,dy)||1;if(q<80){const f=(80-q)*.45;x+=dx/q*f;y+=dy/q*f}}
+  cx.fillStyle=p.c;cx.beginPath();cx.arc(x,y,Math.max(.1,p.r),0,7);cx.fill()}
+ cx.globalAlpha=Math.max(0,Math.min(1,(e-900)/450));cx.fillStyle='#fff';for(const l of labels){cx.font=`${l.b?800:500} 14px "Schibsted Grotesk",Arial`;cx.textAlign=l.m||'left';cx.lineWidth=4;cx.strokeStyle='#08382a';const x=l.m==='left'?Math.max(2,l.x-10):l.m==='right'?Math.min(W-2,l.x+12):l.x;cx.strokeText(l.s,x,l.y);cx.fillText(l.s,x,l.y)}cx.globalAlpha=1;
+ if(cur==='map'&&hot>=0){const p=P[hot];cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.arc(p.x,p.y,p.r+4,0,7);cx.stroke()}
+ if(e<1400||live)raf=requestAnimationFrame(tick)}
+const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+const at=e=>{const b=cv.getBoundingClientRect();ptr={x:e.clientX-b.left,y:e.clientY-b.top};if(cur==='map'){let m=18;hot=-1;P.forEach((p,i)=>{const q=Math.hypot(p.x-ptr.x,p.y-ptr.y);if(p.to.n&&q<m){m=q;hot=i}});if(hot>=0)$('cap').textContent=P[hot].to.n}kick()};
+cv.addEventListener('pointermove',at);cv.addEventListener('pointerdown',at);cv.addEventListener('pointerleave',()=>{ptr=null;kick()});
+
+/* Scrolling picks the layout. */
+const steps=[...document.querySelectorAll('.step')];
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight;$('bar').style.transform=`scaleX(${m>0?Math.min(1,scrollY/m):0})`;if($('v-home').hidden)return;const y=innerHeight*(innerWidth<900?.8:.55);let s=steps[0];for(const e of steps)if(e.getBoundingClientRect().top<y)s=e;go(s.dataset.l)}
+addEventListener('scroll',onScroll,{passive:true});
+let lw=0;const ro=new ResizeObserver(()=>{if(!cv.clientWidth||(Math.abs(cv.clientWidth-lw)<2&&Math.abs(cv.clientHeight-H)<90))return;lw=cv.clientWidth;const l=cur||'name';go(l,true)});ro.observe(cv);
+
+/* Pages: home and three case studies, on the hash, with a shared-title transition. */
+const V=['home','scouting','nfl','stadium'];let view='home',homeY=0;
+const jump=id=>{const e=$(id);scrollTo({top:e.getBoundingClientRect().top+scrollY-56,behavior:calm.matches?'auto':'smooth'})};
+function route(first){const h=location.hash.slice(1),v=V.includes(h)?h:'home',target={about:'s-about',contact:'s-contact',work:'s1'}[h];
+ if(h==='contact'&&view!=='home')return jump('s-contact');
+ if(v===view){if(target)jump(target);else if(h==='home'&&!first)scrollTo({top:0,behavior:calm.matches?'auto':'smooth'});return}
+ const link=view==='home'?document.querySelector(`.step a[href="#${v}"]`)?.closest('.step').querySelector('h2'):null,title=$('v-'+v).querySelector('h1');
+ if(view==='home')homeY=scrollY;
+ const swap=()=>{if(link)link.style.viewTransitionName='';V.forEach(x=>$('v-'+x).hidden=x!==v);view=v;if(v!=='home'){if(link)title.style.viewTransitionName='ttl';scrollTo(0,0)}else{scrollTo(0,target?0:homeY);if(target)jump(target)}onScroll()};
+ if(first||calm.matches||!document.startViewTransition)return swap();
+ if(link)link.style.viewTransitionName='ttl';const t=document.startViewTransition(swap);t.finished.catch(()=>{}).finally(()=>title.style.viewTransitionName='')}
+if('scrollRestoration'in history)history.scrollRestoration='manual';
+addEventListener('hashchange',()=>route());
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
+
+/* Static charts */
+$('cal').innerHTML=[['Close call',55,57],['Leaning',64,71],['Confident',75,72],['Very confident',85,89]].map(([n,a,b])=>`<div class="row"><span>${n}</span><div><div class="hb"><i style="width:${a*.85}%"></i>${a}%</div><div class="hb"><i class="o" style="width:${b*.85}%"></i>${b}%</div></div></div>`).join('');
+$('err').innerHTML=[['29 inputs',.6163],['65 inputs',.6240,1],['29, simpler model',.6132]].map(([n,v,o])=>`<div class="row"><span>${n}</span><div class="hb"><i class="${o?'o':''}" style="width:${(v-.6)/.024*78}%"></i>${v.toFixed(4)}</div></div>`).join('');
+$('copy').addEventListener('click',()=>navigator.clipboard.writeText('adoddapaneni30@gatech.edu').then(()=>$('copy').textContent='Copied',()=>$('copy').textContent='Select the address above to copy'));
+
+/* Scouting tool */
+const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),S=['Shots','Expected goals','Key passes','Passes into box','Progressive passes','Pass accuracy','Dribbles','Progressive carries','Tackles','Interceptions','Pressures','Aerials won'];let me,ot;
+$('bars').innerHTML=S.map(s=>`<div class="r"><span>${s}</span><div><div class="b2"><i style="background:${LEM};width:0"></i><span></span></div><div class="b2"><i style="background:${HOT};width:0"></i><span></span></div></div></div>`).join('');
+const show=()=>{$('me').textContent='Most like '+me.n;$('info').textContent=`${me.t}, ${me.l}. ${me.g}, ${me.s.toLowerCase()}.`;
+ $('list').innerHTML=me.k.map(([n,v],i)=>{const d=by[n];return `<button data-i="${i}" aria-pressed="${d===ot}"><span><b>${esc(n)}</b><small>${esc(d.t)}, ${esc(d.l)}</small></span><strong>${v}%</strong></button>`}).join('');
+ $('key').innerHTML=`<span><i style="background:${LEM}"></i>${esc(me.n)}</span><span><i style="background:${HOT}"></i>${esc(ot.n)}</span>`;
+ $('bars').querySelectorAll('.b2').forEach((b,j)=>{const v=(j%2?ot:me).p[j>>1];b.firstChild.style.width=v*.86+'%';b.lastChild.textContent=v})};
+const pick=(d,o)=>{me=d;ot=by[o]||by[d.k[0][0]];$('q').value='';$('hits').innerHTML='';show()};
+$('q').addEventListener('input',()=>{const t=plain($('q').value.trim());$('hits').innerHTML=t.length<2?'':(D.filter(d=>d.f.includes(t)).sort((a,b)=>b.m-a.m).slice(0,6).map(d=>`<button data-n="${esc(d.n)}">${esc(d.n)}, ${esc(d.t)}</button>`).join('')||'<button disabled>No player with 900+ minutes found</button>')});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('hits').querySelector('[data-n]')?.click();if(e.key==='Escape')$('hits').innerHTML=''});
+for(const i of['hits','pre'])$(i).addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b)pick(by[b.dataset.n])});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ot=by[me.k[b.dataset.i][0]];show()}});
+fetch('players.json').then(r=>r.json()).then(j=>{D=j;D.forEach(d=>{by[d.n]=d;d.f=plain(d.n+' '+d.t)});$('pre').innerHTML=["N'Golo Kanté",'Riyad Mahrez','Jamie Vardy','Mesut Özil','Lionel Messi'].filter(n=>by[n]).map(n=>`<button data-n="${esc(n)}">${esc(n)}</button>`).join('');pick(by["N'Golo Kanté"]);if(cur==='map')go('map',true)}).catch(()=>$('me').textContent='Could not load the players. Reload to try again.');
+
+const start=()=>{route(true);onScroll();if(cur==='name')go('name',true)};
+(document.fonts?.load?Promise.race([document.fonts.load('800 40px "Schibsted Grotesk"'),new Promise(r=>setTimeout(r,1200))]).catch(()=>{}):Promise.resolve()).then(start);
+}
+</script>
+</body></html>
