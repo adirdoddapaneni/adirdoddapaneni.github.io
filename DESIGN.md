@@ -4,11 +4,11 @@ Follow these every time this site changes. If a change needs to break a rule, ch
 
 ## What this repo is
 
-A static site: one `index.html` with inline CSS, JavaScript and data, served by GitHub Pages. There is no `package.json`, Tailwind config, `globals.css`, React or shadcn/ui, so don't add imports for them.
+A static site: `index.html` for the projects, one page per tool (`routes.html`, `inventory.html`, `scouting.html`, `fourth-down.html`, listed on `tools.html`) and `data.html` for the write-up. Each page has its CSS, JavaScript and data inline. Photos are in `img/`. GitHub Pages serves it all. There is no `package.json`, Tailwind config, `globals.css`, React or shadcn/ui, so don't add imports for them.
 
 ## Look
 
-Stark and typographic: huge capitals, thin outlines, lots of empty space. Data is the only decoration.
+Stark and typographic: huge capitals, thin outlines, lots of empty space. One real photo per project keeps it from feeling empty.
 
 ## Fonts
 
@@ -22,9 +22,9 @@ Never use Inter, Roboto, Open Sans, Arial or system-ui.
 
 ## Color
 
-All colors are CSS variables on `:root`. Background `--bg` #17181b (charcoal), cards `--cd` #222428, text `--fg` #f1f0ec, labels `--lb` #cbcac5, borders `--bd` and `--b2`.
+All colors are CSS variables. Navy is the default: background `--bg` #0c1a2e, cards `--cd` #14263f, text `--fg` #f6f2e9, labels `--lb` #c6cfdb, accent `--ac` #e6b95c. Visitors can switch to ivory or green in the menu, which sets `data-look` on the page. Check all three after any change.
 
-The accent `--ac` #e8ff5a marks links, key results and interactive controls. Never in charts.
+The accent marks links, key results and interactive controls. Route colors on the delivery map are the one exception.
 
 ## Charts
 
@@ -39,8 +39,10 @@ Solid means yes or first, outline means no or second, gray means background. Sha
 | Case study | `.case` with `dl.pao` |
 | Outcome number | `.num` |
 | Bar pair | `.bars` |
-| Scouting tool | `#tool` |
-| Fourth-down tool | `#fourthtool` |
+| Card photo | `.im` |
+| Tool page header | `.hd` |
+| Headshot | `.av` |
+| Color switch | `.lk2`, inside `.nv` |
 | Sticky menu | `.nv` |
 | Data write-up | `data.html` and its PDF |
 
@@ -50,9 +52,10 @@ Every project opens with its tools, a one-line result and its data size and date
 
 ## Forbidden
 
-- Rounded corners, shadows and gradients
+- Rounded corners and shadows, except the round headshot and color dots
+- Gradients, except the dark layer that keeps text readable over a photo
 - Three equal cards in a row, or centered heroes
-- Icon libraries and stock photos
+- Icon libraries, and photos that aren't free to use. Credit every photo in the footer
 - Blinking or pulsing indicators
 
 ## Motion
@@ -61,7 +64,7 @@ Dots move from one chart into the next. Everything must still work with reduced 
 
 ## Consulting version
 
-Add `?for=consulting` to the address to show the stadium project first.
+Add `?for=consulting` to the address to show the stadium project first, or `?for=operations` for delivery routes.
 
 ## Confidential work
 
