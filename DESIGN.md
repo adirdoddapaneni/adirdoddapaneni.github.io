@@ -4,7 +4,7 @@ Follow these every time this site changes. If a change needs to break a rule, ch
 
 ## What this repo is
 
-A static site: `index.html` for the projects, one page per tool (`routes.html`, `inventory.html`, `scouting.html`, `fourth-down.html`, listed on `tools.html`) and `data.html` for the write-up. Each page has its CSS, JavaScript and data inline. Photos are in `img/`. GitHub Pages serves it all. There is no `package.json`, Tailwind config, `globals.css`, React or shadcn/ui, so don't add imports for them.
+A static site: `index.html` for the projects, one page per tool (`routes.html`, `house.html`, `inventory.html`, `scouting.html`, `fourth-down.html`, listed on `tools.html`) and `data.html` for the write-up. Each page has its CSS, JavaScript and data inline. Photos are in `img/`. GitHub Pages serves it all. There is no `package.json`, Tailwind config, `globals.css`, React or shadcn/ui, so don't add imports for them.
 
 ## Look
 
